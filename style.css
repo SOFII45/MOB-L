@@ -1,0 +1,71 @@
+/* Yazı Tiplerini Sadeleştirme (Okunabilirlik Odaklı) */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+.stApp {
+    background-color: #f4f7f9 !important; /* Gözü yormayan çok açık gri */
+    font-family: 'Inter', sans-serif !important;
+}
+
+/* Tüm metinlerin rengini netleştirelim */
+h1, h2, h3, p, span, label {
+    color: #1a1a1a !important; /* Tam siyah yerine çok koyu gri (daha soft) */
+}
+
+/* SIDEBAR (YAN MENÜ) - Daha Modern */
+[data-testid="stSidebar"] {
+    background-color: #002b5c !important; /* Gece mavisi */
+    border-right: 2px solid #cc0000 !important;
+}
+
+[data-testid="stSidebar"] * {
+    color: #ffffff !important;
+}
+
+/* TABLAR (KIRMIZI MENÜLER) - Netleştirme */
+.stTabs [data-baseweb="tab"] {
+    background-color: #e0e0e0 !important;
+    color: #333 !important;
+    border-radius: 8px 8px 0 0 !important;
+    padding: 12px 25px !important;
+    border: none !important;
+    transition: 0.3s;
+}
+
+.stTabs [data-baseweb="tab"]:hover {
+    background-color: #cc0000 !important;
+    color: white !important;
+}
+
+.stTabs [data-baseweb="tab"][aria-selected="true"] {
+    background-color: #cc0000 !important;
+    color: white !important;
+    font-weight: bold !important;
+}
+
+/* KARTLAR VE KUTULAR (Okunabilirlik için beyaz arka plan) */
+.stMarkdown div[data-turn-to-red="true"] {
+    background-color: white !important;
+    border: 1px solid #ddd !important;
+    padding: 20px !important;
+    border-radius: 12px !important;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05) !important;
+}
+
+/* GİRİŞ ALANLARI */
+.stTextInput input, .stTextArea textarea {
+    background-color: white !important;
+    color: #1a1a1a !important;
+    border: 1px solid #ccd6dd !important;
+    border-radius: 8px !important;
+}
+
+/* BUTONLAR */
+.stButton>button {
+    background-color: #cc0000 !important;
+    color: white !important;
+    border-radius: 8px !important;
+    font-weight: 600 !important;
+    border: none !important;
+    padding: 10px 20px !important;
+    width: 100%;
+}
